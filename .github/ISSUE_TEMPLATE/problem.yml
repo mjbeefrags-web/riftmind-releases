@@ -1,0 +1,25 @@
+name: Report a problem
+description: Something in RiftMind is broken or confusing
+body:
+  - type: markdown
+    attributes:
+      value: Reports are public. Don't include a Riot key, an AI key or a password.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Say what you did and what you expected. Pictures help.
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where?
+      options: [Installing or updating, Before a game or champ select, The overlay in game, After a game, Somewhere else]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: RiftMind version
+      description: It is in the name of the installer you downloaded.
